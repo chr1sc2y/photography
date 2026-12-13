@@ -12,7 +12,8 @@ Open http://localhost:1313.
 
 ## Common Agent Tasks
 
-- Add photos: follow [docs/sop-add-photo.md](docs/sop-add-photo.md).
+- Choose photos: read [docs/curation.md](docs/curation.md).
+- Add or remove photos: follow [docs/sop-add-photo.md](docs/sop-add-photo.md).
 - Edit non-photo site content: follow [docs/sop-site-edit.md](docs/sop-site-edit.md).
 - Understand the stack: read [docs/tech-stack.md](docs/tech-stack.md).
 - Maintain the site: read [docs/maintenance.md](docs/maintenance.md).

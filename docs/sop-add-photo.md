@@ -1,6 +1,6 @@
 # SOP: Adding a New Photo
 
-This is the standard procedure for adding one or more photos to the gallery. All steps are executed by Claude on instruction from the content owner.
+This is the standard procedure for adding one or more photos to the gallery. The maintaining agent runs all steps. Which photos to use is decided as described in [curation.md](curation.md).
 
 ---
 
@@ -12,10 +12,6 @@ This is the standard procedure for adding one or more photos to the gallery. All
 ---
 
 ## Step 1: Determine target album
-
-If the owner asks for screening, recommendation, or review, do not add files yet.
-Present recommended filenames and thumbnails only. Continue with this SOP only
-after the owner explicitly approves the exact filenames to add.
 
 Choose which album the photo belongs to:
 
@@ -139,9 +135,11 @@ resources:
 
 1. Delete the file from `content/<Album>/`
 2. Remove the corresponding `- src: <filename>` line from `index.md`
-3. Commit and push
+3. If it was the `featured_image`, choose another cover
+4. Record the removal in [curation.md](curation.md)
+5. Commit and push
 
-Note: the file blob will remain as a placeholder in git history (this is expected — see maintenance.md).
+Note: the file stays in the public Git history (see maintenance.md).
 
 ---
 
@@ -154,6 +152,7 @@ Note: the file blob will remain as a placeholder in git history (this is expecte
 [ ] featured_image updated if this is the new cover
 [ ] `python3 -m unittest discover tests` passes
 [ ] `hugo --minify` passes
+[ ] Decision log in docs/curation.md updated
 [ ] git commit with descriptive message
 [ ] git push to main
 [ ] Verified live on photography.prov1dence.top

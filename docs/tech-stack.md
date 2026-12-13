@@ -17,7 +17,7 @@ Static photography portfolio site hosted on GitHub Pages, built with Hugo. No ba
 | Component | Details |
 |-----------|---------|
 | **Hugo** | v0.143.1 extended |
-| **Theme** | [hugo-theme-gallery v4](https://github.com/nicokaiser/hugo-theme-gallery) (git submodule) |
+| **Theme** | [hugo-theme-gallery v4](https://github.com/nicokaiser/hugo-theme-gallery) (Hugo module) |
 | **Go modules** | `github.com/nicokaiser/hugo-theme-gallery/v4 v4.6.6` |
 
 Hugo compiles `content/` into a static site. The gallery theme handles image resizing (thumbnails), lightbox, and responsive layouts at build time using Hugo's built-in image processing pipeline.
@@ -88,7 +88,7 @@ Hugo config lives in `config/_default/hugo.toml`. Key settings:
 Requirements: Hugo extended (≥ 0.121.2), Go, Git.
 
 ```bash
-git clone --recurse-submodules git@github-chr1sc2y:chr1sc2y/photography.git
+git clone git@github-chr1sc2y:chr1sc2y/photography.git
 cd photography
 hugo server
 ```
