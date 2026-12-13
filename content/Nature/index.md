@@ -49,30 +49,18 @@ resources:
     params: {weight: 18}
   - src: DSC02950.jpg
     params: {weight: 19}
-  - src: DJI_20240403135236_0017_D.jpg
-    params: {weight: 20}
   - src: DSC08756.jpg
-    params: {weight: 21}
-  - src: DSC09961.jpg
-    params: {weight: 22}
+    params: {weight: 20}
   - src: DJI_20251225180718_0030_D.jpg
-    params: {weight: 23}
+    params: {weight: 21}
   - src: DSC06468.jpg
-    params: {weight: 24}
+    params: {weight: 22}
   - src: DJI_20241208170043_0019_D.jpeg
-    params: {weight: 25}
-  - src: DSC07083.jpg
-    params: {weight: 26}
-  - src: DSC00863.jpg
-    params: {weight: 27}
+    params: {weight: 23}
   - src: DJI_20250502110847_0015_D.jpg
-    params: {weight: 28}
-  - src: DSC01038.jpg
-    params: {weight: 29}
-  - src: DSC03854.jpg
-    params: {weight: 30}
+    params: {weight: 24}
   - src: DSC05681.jpg
-    params: {weight: 31}
+    params: {weight: 25}
   - src: DJI_20251102114530_0114_D.jpg
-    params: {weight: 32}
+    params: {weight: 26}
 ---

@@ -23,54 +23,50 @@ resources:
     params: {weight: 5}
   - src: EUR06185.jpg
     params: {weight: 6}
-  - src: DSC05543.jpg
-    params: {weight: 7}
   - src: EUR00139.jpg
-    params: {weight: 8}
+    params: {weight: 7}
   - src: EUR00135.jpg
-    params: {weight: 9}
+    params: {weight: 8}
   - src: DSC08058.jpg
-    params: {weight: 10}
+    params: {weight: 9}
   - src: EUR06573.jpg
-    params: {weight: 11}
+    params: {weight: 10}
   - src: EUR04596.jpg
-    params: {weight: 12}
+    params: {weight: 11}
   - src: DSC02760.jpeg
-    params: {weight: 13}
+    params: {weight: 12}
   - src: EUR08327.jpg
-    params: {weight: 14}
+    params: {weight: 13}
   - src: DSC09295.jpg
-    params: {weight: 15}
+    params: {weight: 14}
   - src: EUR07720.jpg
-    params: {weight: 16}
+    params: {weight: 15}
   - src: EUR03821-Signed.jpg
-    params: {weight: 17}
+    params: {weight: 16}
   - src: DSC08113.jpg
-    params: {weight: 18}
+    params: {weight: 17}
   - src: EUR05789.jpg
-    params: {weight: 19}
+    params: {weight: 18}
   - src: EUR08023.jpg
-    params: {weight: 20}
+    params: {weight: 19}
   - src: DSC08784.jpg
-    params: {weight: 21}
+    params: {weight: 20}
   - src: EUR06426.jpg
-    params: {weight: 22}
+    params: {weight: 21}
   - src: DSC05818.jpg
-    params: {weight: 23}
+    params: {weight: 22}
   - src: EUR00785-Signed.jpg
-    params: {weight: 24}
+    params: {weight: 23}
   - src: EUR06098.jpg
-    params: {weight: 25}
+    params: {weight: 24}
   - src: EUR08425.jpg
-    params: {weight: 26}
+    params: {weight: 25}
   - src: DSC09272.jpg
-    params: {weight: 27}
+    params: {weight: 26}
   - src: EUR09620-Signed.jpg
-    params: {weight: 28}
-  - src: DSC06449.jpg
-    params: {weight: 29}
+    params: {weight: 27}
   - src: EUR03920-Signed.jpg
-    params: {weight: 30}
+    params: {weight: 28}
   - src: 2.jpeg
-    params: {weight: 31}
+    params: {weight: 29}
 ---

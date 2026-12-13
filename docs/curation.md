@@ -6,7 +6,8 @@ owner can overrule any choice. Update this file in the same commit as any change
 ## Standard
 
 The owner wants a generous selection, so keep looking through the archive for more, but never
-lower the bar to reach a number. A photo goes up only if it has all of these:
+lower the bar to reach a number. Variety, a new species or a new place is not a reason by itself: ask
+whether the photo would stop someone who has never been there. A photo goes up only if it has all of these:
 
 - A clear subject or a strong visual rhythm, readable at thumbnail size.
 - Good light, atmosphere or a distinctive moment. A correct record of a place is not enough.
@@ -51,9 +52,23 @@ Do not reverse these without asking.
   DSCF0503, DSCF3461. Nature DJI_20240404130334_0020_D, DJI_20241226160909_0004_D,
   DJI_20251102114530_0114_D, DSC01186, DSC08756. Portrait DSC00128.
 - **Turned down by the owner:** EUR05243 (hyena), DSCF3468 (Flinders Street), DSC02515, DSCF0563,
-  and the Nature photos with a person: DSC05481, DSC05184, DSC00899.
+  and the Nature photos with a person: DSC05481, DSC05184, DSC00899. Also Cities DSC03192
+  (church window), as too ordinary.
 
 ## Decision Log
+
+### 2026-12-13: stricter second look, 100 to 87 photos
+
+The owner called DSC03192 ordinary. The expansion had let in photos for variety, so the new ones were
+judged again and the weak ones came down.
+
+| Removed | Reason |
+| --- | --- |
+| Cities DSC03192, DSC09864, DSC08429, DSC00286, DSC06678 | Plain window; tourist views of taxis, a shelter, a market and a water town |
+| Nature DSC09961, DSC07083 | Busy park scenes |
+| Nature DSC00863, DSC03854 | Landmark in flat noon light; heavy grade with houses and power lines |
+| Nature DSC01038, DJI_20240403135236_0017_D | Weaker repeat of DSC01186; dune with cars and no focal point |
+| Animals DSC05543, DSC06449 | Close, but plain portraits with distracting surroundings |
 
 ### 2026-12-13: people removed from Nature, 103 to 100 photos
 
