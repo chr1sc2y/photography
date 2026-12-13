@@ -11,6 +11,7 @@ params:
   sort_order: desc
   sort_by: Date # Name 
 resources:
+  - src: DJI_20240402094617_0015_D.jpg
   - src: DSCF3461.jpg
   - src: DSC07632.jpg
   - src: DSC09874.jpg

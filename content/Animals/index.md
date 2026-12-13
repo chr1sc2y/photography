@@ -11,6 +11,8 @@ params:
   sort_order: desc
   sort_by: Date # Name 
 resources:
+  - src: DSC08784.jpg
+  - src: EUR07720.jpg
   - src: DSC09272.jpg
   - src: EUR06185.jpg
   - src: EUR06426.jpg
