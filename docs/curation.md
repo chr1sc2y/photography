@@ -5,7 +5,8 @@ owner can overrule any choice. Update this file in the same commit as any change
 
 ## Standard
 
-A smaller, stronger portfolio beats a bigger one. A photo goes up only if it has all of these:
+The owner wants a generous selection, so keep looking through the archive for more, but never
+lower the bar to reach a number. A photo goes up only if it has all of these:
 
 - A clear subject or a strong visual rhythm, readable at thumbnail size.
 - Good light, atmosphere or a distinctive moment. A correct record of a place is not enough.
@@ -15,6 +16,10 @@ A smaller, stronger portfolio beats a bigger one. A photo goes up only if it has
 
 Judge each album as a set as well. Take a live photo down if it is the weakest in its album and a
 better one replaces it, or if it would not pass this list today. Balanced album sizes are not a goal.
+
+**Order.** Most web copies have no capture date, so order is set by hand: `sort_by: Params.weight` and
+a `weight` per photo in `index.md`. Open with the strongest five, mix subjects, colours and aerials,
+and keep similar scenes apart. Give new photos a place in the sequence, not just the end.
 
 ## Reviewing a Batch
 
@@ -48,6 +53,27 @@ Do not reverse these without asking.
 
 ## Decision Log
 
+### 2026-12-13: expansion, 54 to 103 photos
+
+The owner asked for more photos. 1,631 finished exports were screened by two reviewers, 66 made the
+shortlist, and 49 went up. Nothing came down. Four albums now have a hand-set order.
+
+| Album | Added |
+| --- | --- |
+| Animals (11) | New species: EUR08412 giraffes, EUR08023 gazelles, EUR08425 buffalo, EUR00872 pelican, DSC05818 koala, DSC05543 kookaburra, DSC08113 wagtail, DSC08058 gull, DSC06449 monkeys. New behaviour: EUR00135 zebras resting, DSC09295 two kites fighting |
+| Cities (12) | Asia and architecture: DSC09781 courtyard, DSC09755 dome, DSC06660 blossom wall, DSC06678 water town, DSC09864 taxis, DSC00286 night market, DSC09843 crane and bridge. Melbourne, Sydney and Victoria: DJI_20231229203236_0023_D piles, DJI_20240307190644_0017_D dome at sunset, DSC03192 window, DSC04423 lamp, DSC08429 shelter |
+| Fireworks (3) | DSC01308 over a bridge, Fireworks-5, Fireworks-9 |
+| Nature (23) | Aerials: DJI_20240225163553_0018_D, DJI_20240403135236_0017_D, DJI_20250502110440_0008_D, DJI_20250502110847_0015_D, DJI_20250502140909_0057_D, DJI_20251225180718_0030_D. Mountains and water: DSCF2490, DSC07982, DSC00863, DSC08712, DSC06468, DSC01038, DSC05344, DSC05481. Forest, flowers and autumn: DSC02778, DSC05040, DSC02950, DSC03854, DSC09961, DSC07083, DSC09885, DSC08614. Desert: DSC07831 |
+
+Dust cleaned in the website copies of DSC08712, DSC09295, DSC08113 and DSC08058. DSC07083 is cropped
+at the bottom to remove a stray object.
+
+Close calls left out: EUR00785's twin frame of the fish eagle; topi herd at sunset (repeats
+EUR00139); flying swan (smeared water); a second Hong Kong taxi street; star lanterns (repeats
+DSC00286); red-graded bridge reflection; daytime Opera House with ferry (enough Sydney Harbour);
+winding river in flat light; Twelve Apostles in hard light; a second pink lake, coast road and
+Lakes Entrance aerial (repeat live photos).
+
 ### 2026-12-13: first full review, 59 to 54 photos
 
 Two reviewers scored 59 live photos and 43 candidates, and agreed on this list.
@@ -80,4 +106,7 @@ Close calls left out: DSC03876 (red church in autumn, clutter at the base), EUR0
 EUR00139), DSC00884 (repeats DSC00899), DSC09837 (hard noon light), DSC03841 (heavy grade),
 DSC08476 (many dust spots in the sky).
 
-Weak spots to fill: Astro (3) and Fireworks (2) are thin, and Cities has several plain skylines.
+## Weak Spots to Fill
+
+Astro (3) and Portrait (5) are thin. The archive holds no unused astro export that is good enough, so
+new ones need editing or shooting first. Nature leans on Australian coast and Cities on Sydney Harbour.

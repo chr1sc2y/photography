@@ -73,12 +73,14 @@ Open `content/<Album>/index.md` and add the new file to the `resources` list.
 ```yaml
 resources:
   - src: DSC03838-Signed.jpg
+    params: {weight: 1}
   - src: DSC05420.jpg       # ← add here
-  - src: 1.jpeg
+    params: {weight: 2}     # position in the album
   - src: DSC02762.jpeg
+    params: {weight: 3}
 ```
 
-Order in the `resources` list controls display order when `sort_by: Name`. If `sort_by: Date`, Hugo uses EXIF date — order in the list is then used as a fallback for same-date images.
+With `sort_by: Params.weight` and `sort_order: asc`, the `weight` sets the display order; renumber the photos after it. List order alone has no effect. Astro and Portrait still use `sort_by: Date`, which falls back to the filename because most web copies carry no capture date.
 
 To set the album cover image, update `featured_image`:
 
@@ -119,10 +121,11 @@ weight: 20          # controls sort order on home page (lower = earlier)
 params:
   featured_image: <filename>.jpg
   theme: dark
-  sort_order: desc
-  sort_by: Date
+  sort_order: asc
+  sort_by: Params.weight
 resources:
   - src: <filename>.jpg
+    params: {weight: 1}
 ---
 ```
 
