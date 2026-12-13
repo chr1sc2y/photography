@@ -39,6 +39,7 @@ Small dust spots may be cleaned in the website copy. Never change the owner's or
 
 - Photos where a private person is recognisable and is the main subject: do not add new ones unless
   the owner names the photo. Small figures, silhouettes and people seen from behind are fine.
+- **Nature has no people** as a focal point, however small or seen from behind (owner, 2026-12-13).
 - Never put a person's name in a filename, caption, commit message or document here.
 
 ## Owner's Choices
@@ -49,9 +50,16 @@ Do not reverse these without asking.
   EUR06426, EUR06475, EUR07720. Cities DJI_20240402094617_0015_D, DSC06475, DSC07632, DSC09874,
   DSCF0503, DSCF3461. Nature DJI_20240404130334_0020_D, DJI_20241226160909_0004_D,
   DJI_20251102114530_0114_D, DSC01186, DSC08756. Portrait DSC00128.
-- **Turned down by the owner:** EUR05243 (hyena), DSCF3468 (Flinders Street), DSC02515, DSCF0563.
+- **Turned down by the owner:** EUR05243 (hyena), DSCF3468 (Flinders Street), DSC02515, DSCF0563,
+  and the Nature photos with a person: DSC05481, DSC05184, DSC00899.
 
 ## Decision Log
+
+### 2026-12-13: people removed from Nature, 103 to 100 photos
+
+The owner asked for Nature photos with a person in them to come down: DSC05481 (walkway), DSC05184
+(angler) and DSC00899 (figure in lavender). DSC07831 (buggy) and DSC07770 (distant camel riders)
+stayed, because the vehicle and the dune are the subject.
 
 ### 2026-12-13: expansion, 54 to 103 photos
 
