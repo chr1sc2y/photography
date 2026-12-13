@@ -42,6 +42,11 @@ title = "Prov1dence"
     disableLatLong = true
     includeFields = "ImageDescription|Orientation"
 
+# Never publish the source images in content/; pages use the smaller generated copies.
+[[cascade]]
+  [cascade.build]
+    publishResources = false
+
 [module]
   [module.hugoVersion]
     min = "0.121.2"

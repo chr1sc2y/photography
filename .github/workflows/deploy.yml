@@ -36,4 +36,6 @@ jobs:
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./public
+          # Keep one commit only, so old published images do not stay in the history.
+          force_orphan: true
           cname: photography.prov1dence.top

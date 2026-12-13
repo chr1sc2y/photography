@@ -27,6 +27,13 @@ Use this workflow whenever the owner asks to add photos:
 9. Commit only source changes on `main`. Do not commit `public/`, `resources/_gen/`,
    or `.hugo_build.lock`.
 
+## Published Image Sizes
+
+Pages use WebP copies that Hugo makes: 600 px thumbnails and a 1600 px viewer image, which is also
+what the download button gives. The files in `content/` are never published (`publishResources = false`
+in `hugo.toml`). Keep it that way: do not link to `$image.RelPermalink` in a template. This GitHub
+repository is public, so never commit a full-size photo either.
+
 ## Photo Selection Bar
 
 Only add photos that feel portfolio-worthy. Prefer:
